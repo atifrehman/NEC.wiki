@@ -24,6 +24,6 @@ G. Web layer: The web layer is showing a graphical user interface for real time 
 **3. Cloud**
 The Cloud application will comprise of all the layers except the Web layer and the subpart of the data access layer. Since we don’t need to send data more farther than the cloud.
 **4. Evaluation**
-The authors built their prototype using Desktop PC of 16 GB RAM, corei-7, 4710HQ-CPU and 2,5GHZ core. ndnSIM is running on Linux using VMware and is one hope distance from the edge PC. For the cloud we used Microsoft Azure windows server 2012 R2 of following scpecifications: 8 GB RAM, Intel(R) Xeon(R) CPU E5-2673 v3 @ 2.40Ghz  2.40Ghz 15GB SSD​. We find that our system meets our goal and can accommodate the traffic. NDN is simulated in the ndnSIM simulator while Edge and Cloud are implemented at Microsoft Visual Studio 2017. For the database we use SQL 2017 developer version at the Edge nodes. Moreover, we also used Internet Information Services (IIS) in order to host websites, web applications and services needed by users or developers such as APIs and Web Interfaces.
+Update soon
 **Required Skills**
 NDN: ndnSIM EDGE & Cloud: ASP.NET, Entity Framework, SQL, MongoDB, Razor, JavaScript, and jQuery
